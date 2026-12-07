@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techfest 2026-27 | IIT Bombay</title>
+<meta name="description" content="Techfest, IIT Bombay's annual science and technology festival. 30th edition, 16–18 December 2026, Powai, Mumbai.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#competitions">Skip to competitions</a>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="Techfest home">techfest<span>.</span></a>
+  <nav aria-label="Primary">
+    <a href="#numbers">About</a>
+    <a href="#competitions">Competitions</a>
+    <a href="#path">How to qualify</a>
+    <a href="#history">History</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <canvas id="wall" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <p class="meta">IIT Bombay, Powai, Mumbai</p>
+    <h1>Thirty years of building things that move.</h1>
+    <p class="lede">Asia's largest student-run science and technology festival returns for its 30th edition with robots, code, quant puzzles and ideas for a better India.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#competitions">Browse competitions</a>
+      <a class="btn ghost" href="#path">See how to qualify</a>
+    </div>
+  </div>
+  <div class="countdown" role="timer" aria-live="off">
+    <p class="cd-label">Doors open 16 December 2026</p>
+    <div class="cd-row">
+      <div><b id="cd-d">00</b><span>days</span></div>
+      <div><b id="cd-h">00</b><span>hours</span></div>
+      <div><b id="cd-m">00</b><span>minutes</span></div>
+      <div><b id="cd-s">00</b><span>seconds</span></div>
+    </div>
+  </div>
+  <p class="hint">Move your cursor over the wall. Click to send a pulse.</p>
+</section>
+
+<section class="numbers" id="numbers">
+  <h2>A student team, a campus, three days.</h2>
+  <p class="sub">Techfest started in 1998 and is organised entirely by students of IIT Bombay.</p>
+  <dl class="stats">
+    <div><dt>Footfall in a recent edition</dt><dd data-count="175000" data-suffix="+">0</dd></div>
+    <div><dt>Indian colleges reached</dt><dd data-count="2500" data-suffix="+">0</dd></div>
+    <div><dt>International universities reached</dt><dd data-count="500" data-suffix="+">0</dd></div>
+    <div><dt>Competition participants in 2023</dt><dd data-count="35000" data-suffix="+">0</dd></div>
+  </dl>
+</section>
+
+<section class="comps" id="competitions">
+  <div class="head">
+    <h2>Competitions</h2>
+    <p class="sub">Registrations for these have closed. Finalists meet at IIT Bombay from 16 to 18 December 2026.</p>
+  </div>
+  <div class="filters" role="group" aria-label="Filter competitions">
+    <button class="chip on" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="robotics" aria-pressed="false">Robotics</button>
+    <button class="chip" data-f="software" aria-pressed="false">Software and AI</button>
+    <button class="chip" data-f="quant" aria-pressed="false">Quant</button>
+    <button class="chip" data-f="impact" aria-pressed="false">Social impact</button>
+  </div>
+  <ul class="list" id="list"></ul>
+  <p class="note">Details are drawn from public competition listings. Check techfest.org for the official schedule and rules.</p>
+</section>
+
+<section class="path" id="path">
+  <h2>From your city to the grand finale</h2>
+  <ol class="steps">
+    <li><h3>Register your team</h3><p>Teams of one to four sign up before the competition deadline.</p></li>
+    <li><h3>Compete at a zonal</h3><p>Qualifiers run in cities across India, and in partner countries abroad. Some rounds are online.</p></li>
+    <li><h3>Qualify</h3><p>Top teams from each zonal earn a place at the finale.</p></li>
+    <li><h3>Finish at IIT Bombay</h3><p>Compete live on campus, 16 to 18 December 2026.</p></li>
+  </ol>
+</section>
+
+<section class="history" id="history">
+  <div class="head">
+    <h2>1998 to now</h2>
+    <p class="sub">Scroll sideways through the milestones.</p>
+  </div>
+  <ol class="track" tabindex="0" aria-label="Techfest milestones, scrollable">
+    <li><b>1998</b><p>The first Techfest, a platform for student projects from across India.</p></li>
+    <li><b>2006</b><p>Nexus takes robotics workshops and contests beyond Mumbai.</p></li>
+    <li><b>2008</b><p>iNexus carries it overseas, to Sri Lanka, the UAE and Denmark.</p></li>
+    <li><b>2014</b><p>A. P. J. Abdul Kalam, Bjarne Stroustrup and Vint Cerf headline the lectures.</p></li>
+    <li><b>2015</b><p>A record footfall of 1.65 lakh.</p></li>
+    <li><b>2018</b><p>With SoULS, Techfest sets a Guinness World Record for most LED lights lit at once.</p></li>
+    <li><b>2023</b><p>Over 35,000 people take part in competitions.</p></li>
+    <li><b>2025</b><p>TechConnect, the showcase of IIT Bombay's research, is inaugurated by N. R. Narayana Murthy.</p></li>
+    <li class="now"><b>2026</b><p>The 30th edition. 16 to 18 December.</p></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Come to Powai in December.</h2>
+  <p>Questions about visiting, competing or partnering?</p>
+  <a class="btn primary" href="mailto:info@techfest.org">Email info@techfest.org</a>
+  <p class="small">Techfest, IIT Bombay, Powai, Mumbai 400076</p>
+</section>
+</main>
+
+<footer>
+  <p>Techfest, IIT Bombay. Concept landing page.</p>
+  <a href="https://www.techfest.org" rel="noopener">techfest.org</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
